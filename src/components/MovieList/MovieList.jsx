@@ -1,9 +1,10 @@
 import { MovieCard } from '../MovieCard/MovieCard';
 import './MovieList.scss';
 
-export const MovieList = ({ movies }) =>
-  movies.map(movie => (
-    <div className="card" data-cy="Movie">
+export const MovieList = ({ movies }) => (
+  <div className="movies">
+    {movies.map(movie => (
       <MovieCard movie={movie} key={movie.imdbId} />
-    </div>
-  ));
+    ))}
+  </div>
+);
